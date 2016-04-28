@@ -1,6 +1,6 @@
-As mentioned in the README, I used a tutorial.
+As mentioned in [this wiki's Home](/premgane/agolo-slackbot/wiki), I used [a tutorial](http://nordicapis.com/building-an-intelligent-bot-using-the-slack-api/) as the starting point for this project.
 
-But, it was outdated because the official Slack client `npm` module has been renamed. So, I had to do this:
+However, it was outdated because the official Slack client `npm` module has been renamed. So, I had to do the following:
 
 ```bash
 npm install @slack/client --save
