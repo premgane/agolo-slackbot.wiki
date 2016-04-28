@@ -1,6 +1,6 @@
 This bot can easily be deployed as a [Heroku](http://heroku.com) app. However, you should be aware of [the caveats and disadvantages.](Issues-with-deploying-to-Heroku)
 
-If you would still like to deploy to Heroku, follow these instructions:
+If you would still like to deploy to Heroku, follow the instructions on this page. This page assumes you already know how to use Heroku and you have [the toolbelt](https://toolbelt.heroku.com/) all set up.
 
 ## Configure the bot
 
