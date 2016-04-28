@@ -6,8 +6,8 @@ The project [README](https://github.com/premgane/agolo-slackbot/blob/master/READ
 
 This wiki contains extra information about the development and maintenance of this bot.
 
-# Footnote
+# Development Details
 
 A lot of the code in this repo is adapted from this tutorial: http://nordicapis.com/building-an-intelligent-bot-using-the-slack-api/
 
-However, I had to make a significant amount of changes to get it to work. Please see [this page](https://github.com/premgane/agolo-slackbot/wiki/The-official-Slack-client-npm-module) for more details.
+However, I had to make a significant amount of changes to get it to work. If you're interested, please see [this page](https://github.com/premgane/agolo-slackbot/wiki/The-official-Slack-client-npm-module) for more details.
